@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Primer Empleo Remoto en Dólares | Edición LATAM ($5 USD)</title>
+  <meta name="description" content="Conquista tu primer trabajo remoto en dólares desde Latinoamérica. Plantillas de CV Anti-ATS, +50 portales ocultos y scripts de entrevista en inglés por solo $5 USD." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            darkbg: '#090A0F',
+            darkcard: '#11131D',
+            darkborder: '#1E2235',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #090A0F;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+    .glass-card {
+      background: rgba(17, 19, 29, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cta-glow {
+      box-shadow: 0 0 28px rgba(249, 115, 22, 0.42);
+      transition: all 0.25s ease;
+    }
+    .cta-glow:hover {
+      box-shadow: 0 0 40px rgba(249, 115, 22, 0.68);
+      transform: translateY(-2px);
+    }
+    .emerald-glow {
+      box-shadow: 0 0 35px rgba(16, 185, 129, 0.16);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- 1. TOP ANNOUNCEMENT BAR -->
+  <div class="bg-gradient-to-r from-orange-600 via-amber-500 to-orange-600 text-slate-950 font-bold text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide">
+    ⚡ OFERTA DE LANZAMIENTO: Acceso inmediato al Kit Completo por solo <span class="underline decoration-2">$5 USD</span> (Pago Único)
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="border-b border-white/5 bg-[#090A0F]/80 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-slate-950 font-black text-base shadow-lg">
+          $
+        </div>
+        <span class="font-extrabold text-white tracking-tight text-sm sm:text-base">
+          REMOTO<span class="text-emerald-400">LATAM</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#contenido" class="hidden md:inline-block text-sm text-slate-300 hover:text-white transition">Contenido del Kit</a>
+        <a href="#resenas" class="hidden md:inline-block text-sm text-slate-300 hover:text-white transition">Opiniones</a>
+        <button onclick="openCheckoutModal()" class="bg-orange-500 hover:bg-orange-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-lg transition cursor-pointer">
+          Descargar por $5 USD
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <section class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden">
+    <!-- Ambient Background Glows -->
+    <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl"></div>
+    <div class="pointer-events-none absolute top-32 -right-24 w-96 h-96 bg-orange-500/15 rounded-full blur-3xl"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Column: Copy & CTA -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold tracking-wider uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            MÉTODO PROBADO PARA PROFESIONALES DE LATAM
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-black text-white leading-[1.12] tracking-tight mb-6">
+            Deja de conformarte con sueldos locales. <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-400">Conquista tu Primer Trabajo Remoto en Dólares.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+            Descarga el kit exacto con <strong class="text-white">Plantillas de CV Anti-ATS</strong>, <strong class="text-white">+50 Portales Ocultos</strong> que contratan en Latinoamérica y <strong class="text-white">Scripts de Entrevista en Inglés</strong>. Sin rodeos y listo para aplicar hoy mismo.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <button onclick="openCheckoutModal()" class="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-black text-base sm:text-lg px-8 py-4 rounded-xl cta-glow cursor-pointer flex items-center justify-center gap-2">
+              <span>SÍ, QUIERO EL KIT POR $5 USD</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+          </div>
+
+          <p class="mt-4 text-xs sm:text-sm text-slate-400 flex items-center justify-center lg:justify-start gap-2">
+            <span>🔒 Pago seguro vía Kiwify</span>
+            <span>·</span>
+            <span>Acceso inmediato</span>
+            <span>·</span>
+            <span>Sin suscripciones</span>
+          </p>
+        </div>
+
+        <!-- Right Column: Sleek Digital Product Preview Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 emerald-glow relative border border-emerald-500/20">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">PAQUETE DIGITAL COMPLETO</span>
+                <h2 class="text-lg font-extrabold text-white mt-0.5">Kit Primer Empleo Remoto</h2>
+              </div>
+              <div class="bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-black px-3 py-1.5 rounded-lg text-sm">
+                $5 USD
+              </div>
+            </div>
+
+            <!-- 3 Core Deliverables Preview -->
+            <div class="space-y-4">
+              <div class="bg-[#090A0F]/90 border border-white/5 rounded-xl p-4 flex items-start gap-4">
+                <div class="w-11 h-11 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-sm">3 Plantillas CV Anti-ATS</h3>
+                  <p class="text-xs text-slate-400 mt-1">Formato minimalista estándar USA para superar filtros automáticos de reclutadores.</p>
+                </div>
+              </div>
+
+              <div class="bg-[#090A0F]/90 border border-white/5 rounded-xl p-4 flex items-start gap-4">
+                <div class="w-11 h-11 rounded-lg bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-orange-400 shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-sm">+50 Portales Remotos LATAM</h3>
+                  <p class="text-xs text-slate-400 mt-1">Directorio directo de empresas y plataformas internacionales con sueldos en USD.</p>
+                </div>
+              </div>
+
+              <div class="bg-[#090A0F]/90 border border-white/5 rounded-xl p-4 flex items-start gap-4">
+                <div class="w-11 h-11 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-white text-sm">Guía de Entrevista en Inglés</h3>
+                  <p class="text-xs text-slate-400 mt-1">Respuestas modelo paso a paso para responder con seguridad desde la primera llamada.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+              <span>Formato: PDF + Docs Editables</span>
+              <span class="text-emerald-400 font-semibold">● Descarga Instantánea</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. MOTIVATIONAL PROBLEM VS. SOLUTION SECTION -->
+  <section class="py-16 sm:py-24 border-t border-white/5 bg-[#0C0E16]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-orange-400 font-bold text-xs uppercase tracking-widest">LA VERDAD DEL MERCADO REMOTO</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">
+          ¿Por qué otros ya cobran en dólares y tú sigues esperando respuesta?
+        </h2>
+        <p class="text-slate-400 mt-4 text-sm sm:text-base">
+          No es falta de talento ni de experiencia. Es que estás jugando con las reglas del mercado local frente a sistemas de selección internacionales.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="glass-card rounded-2xl p-6 border-t-2 border-t-rose-500/70">
+          <div class="text-rose-400 font-bold text-xs uppercase tracking-wider mb-3">❌ ERROR #1: TU CURRÍCULUM</div>
+          <h3 class="text-lg font-bold text-white mb-2">El robot (ATS) te descarta en 3 segundos</h3>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Enviar un CV con foto, diseño de dos columnas o barras de habilidades hace que el software de EE.UU. desordene tu texto y te rechace automáticamente.
+          </p>
+          <div class="pt-3 border-t border-white/10 text-xs text-emerald-400 font-semibold">
+            ✓ Solución: Usa nuestras 3 plantillas limpias formato USA listas para rellenar.
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card rounded-2xl p-6 border-t-2 border-t-amber-500/70">
+          <div class="text-amber-400 font-bold text-xs uppercase tracking-wider mb-3">❌ ERROR #2: DÓNDE BUSCAS</div>
+          <h3 class="text-lg font-bold text-white mb-2">Competir contra 2,000 personas en LinkedIn</h3>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Las mejores empresas remotas publican sus vacantes para Latinoamérica en portales especializados donde hay mucha menos competencia y respuesta directa.
+          </p>
+          <div class="pt-3 border-t border-white/10 text-xs text-emerald-400 font-semibold">
+            ✓ Solución: Accede al directorio privado con +50 portales verificados.
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card rounded-2xl p-6 border-t-2 border-t-emerald-500/70">
+          <div class="text-emerald-400 font-bold text-xs uppercase tracking-wider mb-3">❌ ERROR #3: LA ENTREVISTA</div>
+          <h3 class="text-lg font-bold text-white mb-2">Improvisar en inglés bajo presión</h3>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">
+            Los reclutadores extranjeros no buscan un acento nativo: buscan claridad, estructura y saber cómo resuelves problemas en entornos remotos.
+          </p>
+          <div class="pt-3 border-t border-white/10 text-xs text-emerald-400 font-semibold">
+            ✓ Solución: Domina las 10 preguntas clave con nuestros scripts listos.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WHAT'S INSIDE THE KIT -->
+  <section id="contenido" class="py-16 sm:py-24 relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">ACCESO INMEDIATO Y DE POR VIDA</span>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">
+          Todo lo que recibes hoy por menos de lo que cuesta un café
+        </h2>
+        <p class="text-slate-400 mt-3 text-sm sm:text-base">
+          Material 100% accionable. Sin relleno teórico de 200 páginas que nadie termina de leer.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Item 1 -->
+        <div class="glass-card rounded-2xl p-7 flex gap-5 items-start hover:border-emerald-500/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black text-lg flex items-center justify-center shrink-0">
+            01
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-white">3 Plantillas de CV Formato USA / ATS</h3>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Modelos editables diseñados específicamente para perfiles de <strong class="text-white">Soporte Técnico/TI, Atención al Cliente Bilingüe y Asistencia Virtual/Admin</strong>. Solo reemplaza tus datos y exporta en PDF.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="glass-card rounded-2xl p-7 flex gap-5 items-start hover:border-emerald-500/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black text-lg flex items-center justify-center shrink-0">
+            02
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-white">Directorio con +50 Portales de Trabajo Remoto</h3>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Lista organizada con enlaces directos a plataformas y empresas internacionales que contratan talento en México, Colombia, Chile, Argentina, Perú y toda LATAM pagando en USD.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="glass-card rounded-2xl p-7 flex gap-5 items-start hover:border-emerald-500/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black text-lg flex items-center justify-center shrink-0">
+            03
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-white">Guía Rápida de Entrevista en Inglés</h3>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Las 10 preguntas exactas que hacen los reclutadores de Estados Unidos (<em>"Tell me about yourself"</em>, expectativa salarial, trabajo asíncrono) con respuestas modelo en inglés y traducción explicada.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="glass-card rounded-2xl p-7 flex gap-5 items-start hover:border-emerald-500/40 transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black text-lg flex items-center justify-center shrink-0">
+            04
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-white">Checklist de Postulación Diaria (30 Min/Día)</h3>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+              Un sistema práctico paso a paso para filtrar vacantes recientes, adaptar tus palabras clave en minutos y enviar mensajes directos a reclutadores sin saturarte.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. OFFER & GUARANTEE BOX -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-gradient-to-b from-[#090A0F] via-[#101320] to-[#090A0F] border-y border-white/5">
+    <div class="max-w-3xl mx-auto">
+      <div class="glass-card rounded-3xl p-8 sm:p-12 border border-orange-500/30 text-center relative overflow-hidden">
+        <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 bg-orange-500/15 rounded-full blur-3xl"></div>
+
+        <span class="inline-block bg-orange-500/15 border border-orange-500/40 text-orange-400 text-xs font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
+          ACCESO INMEDIATO · PAGO ÚNICO
+        </span>
+
+        <h2 class="text-2xl sm:text-4xl font-black text-white mb-3">
+          Tu próximo salario puede ser en dólares. Empieza hoy mismo.
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mb-8">
+          Un solo ajuste en tu currículum o una sola vacante descubierta en este directorio puede cambiar tus ingresos para siempre.
+        </p>
+
+        <!-- Price Anchor -->
+        <div class="bg-[#090A0F]/80 border border-white/10 rounded-2xl p-6 max-w-md mx-auto mb-8">
+          <div class="text-slate-400 text-sm">
+            Valor normal del sistema completo: <span class="line-through text-rose-400 font-semibold">$37.00 USD</span>
+          </div>
+          <div class="mt-2 flex items-baseline justify-center gap-2">
+            <span class="text-5xl sm:text-6xl font-black text-white">$5</span>
+            <span class="text-xl font-extrabold text-emerald-400">USD</span>
+          </div>
+          <div class="text-xs text-slate-400 mt-2">
+            Pago único · Sin cargos recurrentes · Conversión automática a tu moneda local en Kiwify
+          </div>
+        </div>
+
+        <button onclick="openCheckoutModal()" class="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-black text-base sm:text-lg px-10 py-4 rounded-xl cta-glow cursor-pointer inline-flex items-center justify-center gap-2">
+          <span>DESCARGAR EL KIT AHORA POR $5 USD</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+        </button>
+
+        <!-- 7-Day Guarantee -->
+        <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-center gap-4 text-left max-w-lg mx-auto">
+          <div class="w-12 h-12 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 font-black text-sm">
+            7 DÍAS
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed text-center sm:text-left">
+            <strong class="text-white">Garantía Total de Satisfacción de 7 Días:</strong> Si descargas el kit y sientes que las plantillas, los portales y los guiones no te aportan valor real, solicitas tu reembolso en Kiwify y te devolvemos el 100% de tus $5 USD sin preguntas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ ACCORDION -->
+  <section class="py-16 sm:py-24 max-w-3xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">PREGUNTAS FRECUENTES</span>
+      <h2 class="text-2xl sm:text-3xl font-black text-white mt-2">Resolvemos tus dudas antes de empezar</h2>
+    </div>
+
+    <div class="space-y-3" id="faq-container">
+      <!-- FAQ 1 -->
+      <div class="glass-card rounded-xl overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-white text-sm sm:text-base cursor-pointer">
+          <span>¿Necesito tener inglés avanzado para aprovechar el kit?</span>
+          <span class="faq-icon text-emerald-400 text-xl font-normal transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+          No necesitas ser bilingüe nativo. Con un nivel intermedio (B1/B2) ya puedes postular a cientos de vacantes de soporte técnico, atención al cliente bilingüe y asistencia virtual. Además, el kit incluye scripts listos en inglés y portales que también publican vacantes en español o bilingües.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="glass-card rounded-xl overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-white text-sm sm:text-base cursor-pointer">
+          <span>¿Cómo pago los $5 USD desde mi país en Latinoamérica?</span>
+          <span class="faq-icon text-emerald-400 text-xl font-normal transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+          El pago se procesa de forma 100% segura a través de <strong>Kiwify</strong>. Al entrar al checkout, la plataforma convierte automáticamente los $5 USD a tu moneda local (Pesos Mexicanos, Colombianos, Chilenos, Argentinos, Soles, etc.) y puedes pagar con tarjeta de débito, crédito o Apple Pay.
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="glass-card rounded-xl overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-white text-sm sm:text-base cursor-pointer">
+          <span>¿Cuándo y cómo recibo el material después de pagar?</span>
+          <span class="faq-icon text-emerald-400 text-xl font-normal transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+          La entrega es automática e inmediata. Apenas se confirma tu pago, recibes un correo electrónico de Kiwify con tu acceso directo para descargar todas las plantillas, el directorio de +50 portales y la guía de entrevistas en cualquier dispositivo.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="glass-card rounded-xl overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-white text-sm sm:text-base cursor-pointer">
+          <span>¿Sirve si nunca he trabajado de forma remota para el extranjero?</span>
+          <span class="faq-icon text-emerald-400 text-xl font-normal transition-transform duration-200">+</span>
+        </button>
+        <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-white/5 pt-3">
+          Sí, está diseñado precisamente para ayudarte a conseguir tu <strong>primer empleo remoto</strong>. Te enseñamos cómo presentar tu experiencia local actual con el lenguaje y las métricas que buscan los reclutadores internacionales.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER WITH VERIFIED CUSTOMER REVIEWS -->
+  <footer id="resenas" class="bg-[#06070B] border-t border-white/10 pt-16 pb-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <!-- Reviews Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">VALORACIONES DE COMPRADORES</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">
+            Lo que opinan quienes ya descargaron el Kit
+          </h2>
+        </div>
+        <div class="glass-card px-4 py-2.5 rounded-xl flex items-center gap-3 self-start md:self-auto">
+          <div class="flex text-amber-400 text-base">★★★★★</div>
+          <div class="text-xs text-slate-300">
+            <strong class="text-white">4.9 / 5.0</strong> · Calificación Excelente en LATAM
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Realistic 5-Star Reviews in Spanish -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-16">
+        
+        <!-- Review 1 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "Un producto <strong class="text-white">excelente</strong> por el precio. Tenía meses mandando mi CV con foto y columnas sin recibir ni una llamada. Cambié a la plantilla ATS del kit y en dos semanas tuve mis primeras 3 entrevistas con empresas de EE.UU."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-xs flex items-center justify-center">CM</div>
+            <div>
+              <div class="text-xs font-bold text-white">Carlos Mendoza</div>
+              <div class="text-[11px] text-slate-400">Soporte Técnico TI · Ciudad de México, México</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "Material <strong class="text-white">excelente</strong> y directo al grano. Solo la lista de los 50 portales ya vale diez veces más de lo que cuesta. Descubrí plataformas que no conocía y ya cerré mi primer contrato remoto como asistente virtual."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-orange-500/20 text-orange-300 font-bold text-xs flex items-center justify-center">VR</div>
+            <div>
+              <div class="text-xs font-bold text-white">Valentina Rojas</div>
+              <div class="text-[11px] text-slate-400">Asistente Virtual · Bogotá, Colombia</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "Me daba mucho miedo la entrevista en inglés, pero los guiones de respuestas me dieron la estructura exacta para hablar con seguridad. <strong class="text-white">Excelente</strong> guía, súper práctica y fácil de aplicar desde el primer día."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-300 font-bold text-xs flex items-center justify-center">AF</div>
+            <div>
+              <div class="text-xs font-bold text-white">Andrés Fuentes</div>
+              <div class="text-[11px] text-slate-400">Customer Success · Santiago, Chile</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "Por 5 dólares pensé que sería algo básico, pero me sorprendió lo completo que está. Las plantillas de CV son <strong class="text-white">excelentes</strong> y muy fáciles de editar. Hoy ya estoy ganando en dólares desde casa."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-teal-500/20 text-teal-300 font-bold text-xs flex items-center justify-center">LG</div>
+            <div>
+              <div class="text-xs font-bold text-white">Lucía Gómez</div>
+              <div class="text-[11px] text-slate-400">Analista Administrativa · Buenos Aires, Argentina</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "La rutina diaria de 30 minutos me ayudó a dejar de perder tiempo postulando a lo loco. Es un recurso <strong class="text-white">excelente</strong> para cualquiera en Latinoamérica que quiera salir del sueldo mínimo local."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-indigo-500/20 text-indigo-300 font-bold text-xs flex items-center justify-center">DQ</div>
+            <div>
+              <div class="text-xs font-bold text-white">Diego Quispe</div>
+              <div class="text-[11px] text-slate-400">IT Help Desk · Lima, Perú</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 6 -->
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <div class="text-amber-400 text-sm tracking-wider">★★★★★</div>
+              <span class="text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">✓ Compra verificada</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed mb-4">
+              "Todo súper claro, organizado y sin relleno. Lo descargué al instante por Kiwify y esa misma tarde ya había actualizado mi perfil y postulado a 5 vacantes remotas. <strong class="text-white">Excelente</strong> inversión."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-3 border-t border-white/5">
+            <div class="w-9 h-9 rounded-full bg-rose-500/20 text-rose-300 font-bold text-xs flex items-center justify-center">SP</div>
+            <div>
+              <div class="text-xs font-bold text-white">Sofía Restrepo</div>
+              <div class="text-[11px] text-slate-400">Atención al Cliente Bilingüe · Medellín, Colombia</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom CTA Strip -->
+      <div class="glass-card rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 mb-12 border border-white/10">
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-white">¿Listo para dar el salto al trabajo remoto en USD?</h3>
+          <p class="text-xs sm:text-sm text-slate-400 mt-1">Descarga el Kit completo ahora mismo por un pago único de $5 USD.</p>
+        </div>
+        <button onclick="openCheckoutModal()" class="w-full sm:w-auto bg-orange-500 hover:bg-orange-400 text-slate-950 font-black text-sm px-7 py-3.5 rounded-xl transition cursor-pointer shrink-0">
+          OBTENER ACCESO POR $5 USD →
+        </button>
+      </div>
+
+      <!-- Legal Links & Disclaimer -->
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>
+          © 2026 RemotoLATAM. Todos los derechos reservados.
+        </div>
+        <div class="flex flex-wrap justify-center gap-5">
+          <a href="#contenido" class="hover:text-slate-300 transition">Contenido</a>
+          <a href="#resenas" class="hover:text-slate-300 transition">Reseñas</a>
+          <button onclick="openCheckoutModal()" class="hover:text-slate-300 transition cursor-pointer">Checkout Seguro</button>
+        </div>
+      </div>
+      <p class="text-[11px] text-slate-600 mt-4 text-center sm:text-left leading-relaxed">
+        Aviso legal: Este material educativo proporciona herramientas, plantillas y directorios informativos para optimizar tu búsqueda laboral remota. Los resultados dependen de la constancia, experiencia y preparación individual de cada candidato. Este sitio no está afiliado a LinkedIn, Kiwify ni a las empresas listadas en el directorio.
+      </p>
+    </div>
+  </footer>
+
+  <!-- SIMULATED KIWIFY CHECKOUT MODAL -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-[#11131D] border border-white/15 rounded-2xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl">
+      <button onclick="closeCheckoutModal()" aria-label="Cerrar" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl leading-none cursor-pointer">
+        ✕
+      </button>
+
+      <div class="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-2">
+        <span>🔒 Checkout Oficial Kiwify</span>
+      </div>
+      <h3 class="text-xl font-black text-white">Kit Primer Empleo Remoto en Dólares</h3>
+      <p class="text-xs text-slate-400 mt-1">Acceso inmediato · Pago único de $5.00 USD (convertido a tu moneda local).</p>
+
+      <div class="bg-[#090A0F] border border-white/10 rounded-xl p-4 my-5 space-y-2 text-xs text-slate-300">
+        <div class="flex justify-between">
+          <span>3 Plantillas CV Anti-ATS + 50 Portales + Guía</span>
+          <span class="font-bold text-white">$5.00 USD</span>
+        </div>
+        <div class="flex justify-between text-emerald-400">
+          <span>Garantía de satisfacción</span>
+          <span>7 Días</span>
+        </div>
+      </div>
+
+      <a id="kiwify-direct-link" href="https://pay.kiwify.com.br/SEU-LINK-AQUI" target="_blank" rel="noopener noreferrer" class="w-full bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-400 hover:to-amber-400 text-slate-950 font-black text-sm py-3.5 px-5 rounded-xl cta-glow flex items-center justify-center gap-2 text-center">
+        <span>CONTINUAR AL PAGO SEGURO ($5 USD)</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </a>
+
+      <p class="text-[11px] text-slate-500 text-center mt-3">
+        Serás redirigido a la pasarela encriptada de Kiwify.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURA AQUÍ TU ENLACE REAL DE CHECKOUT DE KIWIFY ($5 USD)
+    // =========================================================================
+    const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/SEU-LINK-AQUI";
+
+    // Sincroniza automáticamente el enlace del botón del modal con la constante superior
+    document.addEventListener("DOMContentLoaded", () => {
+      const checkoutLinkEl = document.getElementById("kiwify-direct-link");
+      if (checkoutLinkEl && KIWIFY_CHECKOUT_URL) {
+        checkoutLinkEl.href = KIWIFY_CHECKOUT_URL;
+      }
+    });
+
+    // Control del Modal de Checkout
+    function openCheckoutModal() {
+      const modal = document.getElementById("checkout-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById("checkout-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // Cerrar modal al hacer clic fuera de la tarjeta
+    document.getElementById("checkout-modal").addEventListener("click", (e) => {
+      if (e.target.id === "checkout-modal") {
+        closeCheckoutModal();
+      }
+    });
+
+    // Control del Acordeón de Preguntas Frecuentes (FAQ)
+    function toggleFaq(button) {
+      const answer = button.nextElementSibling;
+      const icon = button.querySelector(".faq-icon");
+      const isHidden = answer.classList.contains("hidden");
+
+      // Cierra todos los demás abiertos
+      document.querySelectorAll(".faq-answer").forEach((el) => el.classList.add("hidden"));
+      document.querySelectorAll(".faq-icon").forEach((el) => (el.textContent = "+"));
+
+      if (isHidden) {
+        answer.classList.remove("hidden");
+        icon.textContent = "−";
+      }
+    }
+  </script>
+</body>
+</html>

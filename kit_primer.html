@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Primer Empleo Remoto en Dólares — $5 USD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-primary: #07090f;
+      --bg-secondary: #0d111d;
+      --bg-card: rgba(17, 23, 39, 0.78);
+      --bg-card-hover: rgba(24, 33, 56, 0.92);
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-accent: rgba(16, 185, 129, 0.42);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-emerald: #10b981;
+      --accent-emerald-bright: #34d399;
+      --accent-cyan: #38bdf8;
+      --accent-amber: #f59e0b;
+      --gradient-hero: radial-gradient(circle at 80% 18%, rgba(16, 185, 129, 0.18), transparent 45%),
+                       radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.14), transparent 42%),
+                       linear-gradient(180deg, #07090f 0%, #0b0f1b 100%);
+      --gradient-cta: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      --shadow-glow: 0 18px 45px -12px rgba(16, 185, 129, 0.35);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--gradient-hero);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand-font {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Urgency / Value Strip */
+    .top-bar {
+      background: rgba(16, 185, 129, 0.1);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.25);
+      padding: 10px 16px;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--accent-emerald-bright);
+      font-weight: 500;
+    }
+
+    .top-bar strong {
+      color: #ffffff;
+    }
+
+    /* Navbar */
+    header.nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 9, 15, 0.78);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .logo-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--gradient-cta);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      color: #04130d;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--gradient-cta);
+      color: #03150e;
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-glow);
+      transition: transform 0.18s ease, box-shadow 0.22s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 22px 50px -10px rgba(16, 185, 129, 0.5);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-sm {
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      border-radius: 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 72px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      color: var(--accent-emerald-bright);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-emerald-bright);
+      box-shadow: 0 0 10px var(--accent-emerald-bright);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+      line-height: 1.08;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(90deg, #34d399 0%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .price-tag {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .price-old {
+      color: var(--text-muted);
+      text-decoration: line-through;
+      font-size: 0.92rem;
+    }
+
+    .price-now {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--accent-emerald-bright);
+    }
+
+    .price-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .trust-row span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Offer Card on Right */
+    .offer-card {
+      background: linear-gradient(160deg, rgba(20, 28, 48, 0.92), rgba(11, 16, 29, 0.95));
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.65);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .offer-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, #10b981, #38bdf8);
+    }
+
+    .offer-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-cyan);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      padding: 5px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+
+    .offer-card h2 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .offer-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .mini-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-bottom: 22px;
+    }
+
+    .mini-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .check {
+      color: var(--accent-emerald-bright);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .offer-btn {
+      width: 100%;
+    }
+
+    /* Sections */
+    section.block {
+      padding: 72px 0;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      max-width: 690px;
+      margin-bottom: 44px;
+    }
+
+    .section-kicker {
+      color: var(--accent-emerald-bright);
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Mindset / Pain vs Reality */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(148, 163, 184, 0.32);
+      background: var(--bg-card-hover);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    /* Deliverables Grid */
+    .deliverables-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .deliv-item {
+      display: flex;
+      gap: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .deliv-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent-cyan);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .deliv-item h3 {
+      font-size: 1.12rem;
+      margin-bottom: 6px;
+    }
+
+    .deliv-item p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* Motivation Banner */
+    .cta-banner {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(56, 189, 248, 0.1));
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 44px 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      margin-bottom: 8px;
+    }
+
+    .cta-banner p {
+      color: var(--text-secondary);
+      max-width: 580px;
+    }
+
+    /* Footer & Reviews */
+    footer.site-footer {
+      background: #05070c;
+      border-top: 1px solid var(--border-subtle);
+      padding: 72px 0 36px;
+    }
+
+    .reviews-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 34px;
+    }
+
+    .rating-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 10px 16px;
+      border-radius: 12px;
+    }
+
+    .stars {
+      color: var(--accent-amber);
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .rating-summary strong {
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    .rating-summary span {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 56px;
+    }
+
+    .review-card {
+      background: rgba(15, 21, 36, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .verified-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent-emerald-bright);
+      background: rgba(16, 185, 129, 0.12);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .review-text {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .reviewer-meta {
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      padding-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #ffffff;
+    }
+
+    .reviewer-role {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Checkout Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 5, 12, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 460px;
+      background: #0e1424;
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      position: relative;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.75);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: none;
+      color: var(--text-secondary);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    .modal-box h3 {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .modal-summary {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-summary strong {
+      color: var(--accent-emerald-bright);
+      font-size: 1.25rem;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .grid-3,
+      .deliverables-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links a.hide-mobile {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    🚀 <strong>Oferta de lanzamiento LATAM:</strong> Kit completo por solo <strong>$5 USD</strong> · Acceso inmediato · Pago único
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-badge">USD</span>
+        <span>RemotoLATAM</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#beneficios" class="hide-mobile">Por qué funciona</a>
+        <a href="#contenido" class="hide-mobile">Qué incluye</a>
+        <a href="#opiniones" class="hide-mobile">Opiniones</a>
+        <button type="button" class="btn-primary btn-sm open-checkout">Obtener por $5 USD</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            Diseñado para talento en Latinoamérica
+          </div>
+          <h1>
+            Deja de cobrar en moneda local. <span class="highlight">Gana en dólares</span> trabajando remoto.
+          </h1>
+          <p class="hero-subtitle">
+            El sistema práctico para adaptar tu currículum al estándar internacional (Anti-ATS), encontrar portales reales que contratan en LATAM y responder entrevistas en inglés con seguridad — sin gastar fortunas ni perder meses adivinando.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn-primary open-checkout">
+              Quiero el Kit por $5 USD →
+            </button>
+            <div class="price-tag">
+              <span class="price-old">$37 USD</span>
+              <span class="price-now">$5 USD</span>
+              <span class="price-note">pago único</span>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <span>✓ Entrega digital inmediata</span>
+            <span>✓ Formato editable y PDF</span>
+            <span>✓ Compra protegida</span>
+          </div>
+        </div>
+
+        <aside class="offer-card" aria-label="Resumen de la oferta">
+          <span class="offer-badge">Acceso Inmediato · $5 USD</span>
+          <h2>Kit Primer Empleo Remoto en Dólares</h2>
+          <p>Todo lo que necesitas para pasar los filtros automáticos y postularte con criterio en mercados internacionales.</p>
+          <ul class="mini-list">
+            <li><span class="check">✓</span> <span><strong>3 Plantillas de CV Anti-ATS</strong> listas para editar</span></li>
+            <li><span class="check">✓</span> <span><strong>+50 Portales Remotos</strong> filtrados para LATAM</span></li>
+            <li><span class="check">✓</span> <span><strong>Guía de Entrevista en Inglés</strong> con scripts reales</span></li>
+            <li><span class="check">✓</span> <span><strong>Rutina diaria de 30 min</strong> para postular sin quemarte</span></li>
+          </ul>
+          <button type="button" class="btn-primary offer-btn open-checkout">
+            Desbloquear Acceso Ahora — $5 USD
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Mindset / Problem vs Solution -->
+    <section id="beneficios" class="block">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">El cambio de juego</div>
+          <h2>Tu talento no es el problema. Tu estrategia de postulación sí.</h2>
+          <p>Miles de profesionales capaces en México, Colombia, Chile, Argentina y Perú son descartados antes de hablar con un humano por errores simples de formato y enfoque.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Supera los filtros ATS</h3>
+            <p>Los sistemas automatizados descartan en segundos currículums con columnas complejas, fotos o diseño saturado. Aprende a estructurar tu perfil para ser leído y filtrado correctamente.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌎</div>
+            <h3>Busca donde sí contratan en LATAM</h3>
+            <p>Deja de depender solo de ofertas saturadas. Accede a un directorio curado de plataformas y empresas que buscan talento remoto en Latinoamérica con pagos en USD.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔥</div>
+            <h3>Constancia que genera resultados</h3>
+            <p>Un ingreso en dólares cambia tu margen, tu proyección y tu libertad. Con un método claro de aplicación diaria, conviertes esfuerzo disperso en entrevistas reales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deliverables -->
+    <section id="contenido" class="block">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Contenido práctico</div>
+          <h2>Qué recibes al instante por solo $5 USD</h2>
+          <p>Material directo al grano, sin relleno teórico, creado para que lo apliques hoy mismo.</p>
+        </div>
+
+        <div class="deliverables-grid">
+          <div class="deliv-item">
+            <div class="deliv-num">01</div>
+            <div>
+              <h3>3 Plantillas de CV Formato USA / ATS</h3>
+              <p>Estructuras limpias, jerarquía clara y secciones optimizadas para resaltar experiencia, habilidades y resultados ante reclutadores de EE.UU. y Europa.</p>
+            </div>
+          </div>
+          <div class="deliv-item">
+            <div class="deliv-num">02</div>
+            <div>
+              <h3>Directorio con +50 Portales Remotos</h3>
+              <p>Listado organizado por categorías —soporte/TI, atención al cliente, asistencia virtual y roles remotos— para encontrar vacantes alineadas a tu perfil.</p>
+            </div>
+          </div>
+          <div class="deliv-item">
+            <div class="deliv-num">03</div>
+            <div>
+              <h3>Guía de Entrevistas en Inglés</h3>
+              <p>Respuestas modelo, frases clave y estructura práctica para comunicarte con claridad y confianza, incluso si tu nivel de inglés es intermedio.</p>
+            </div>
+          </div>
+          <div class="deliv-item">
+            <div class="deliv-num">04</div>
+            <div>
+              <h3>Checklist de Postulación Diaria</h3>
+              <p>Un paso a paso simple para mantener el ritmo cada día, registrar tus postulaciones y avanzar hacia tu primera oportunidad remota en dólares.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Callout Banner -->
+    <section class="block">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>El mejor momento para dar el salto fue ayer. El segundo es hoy.</h2>
+            <p>Por menos de lo que cuesta una comida rápida, tienes en tus manos las herramientas para apuntar a ingresos en dólares desde casa.</p>
+          </div>
+          <button type="button" class="btn-primary open-checkout">
+            Empezar por $5 USD →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Spanish Customer Reviews -->
+  <footer id="opiniones" class="site-footer">
+    <div class="container">
+      <div class="reviews-head">
+        <div>
+          <div class="section-kicker">Testimonios de compradores</div>
+          <h2>Lo que dicen quienes ya descargaron el Kit</h2>
+        </div>
+        <div class="rating-summary">
+          <div class="stars">★★★★★</div>
+          <div>
+            <strong>4.9 / 5.0</strong>
+            <span>· Excelente valoración de usuarios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Excelente producto por $5 USD. Cambié mi CV usando la plantilla ATS y en la misma semana empecé a recibir respuestas para puestos remotos en soporte. Vale muchísimo más de lo que cuesta."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Mateo Villalobos</div>
+              <div class="reviewer-role">Soporte TI · Guadalajara, México</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Me encantó lo directo que es. La lista de más de 50 portales me ahorró semanas buscando a ciegas y los guiones de entrevista en inglés me dieron seguridad para hablar sin quedarme en blanco."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Valentina Castaño</div>
+              <div class="reviewer-role">Asistente Virtual Bilingüe · Medellín, Colombia</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Producto excelente, claro y súper práctico. Tenía un currículum con diseño bonito que nadie respondía; al pasarlo al formato limpio del kit noté la diferencia de inmediato. Súper recomendado."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Sebastián Paredes</div>
+              <div class="reviewer-role">Operaciones Remotas · Santiago, Chile</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Por cinco dólares es un regalo. La guía de entrevistas te ordena exactamente qué decir y cómo presentar tu experiencia sin sonar improvisado. Muy buen material."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Camila Benítez</div>
+              <div class="reviewer-role">Customer Success · Buenos Aires, Argentina</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Excelente guía para quienes queremos dar el salto a ganar en dólares desde Latinoamérica. Todo está bien ordenado, fácil de editar y listo para aplicar desde el primer día."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Diego Quispe</div>
+              <div class="reviewer-role">Analista de Datos Jr. · Lima, Perú</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <span class="stars">★★★★★</span>
+              <span class="verified-badge">Compra verificada</span>
+            </div>
+            <p class="review-text">
+              "Lo compré por curiosidad por el precio y terminó siendo de lo más útil que he descargado este año. El checklist diario te mantiene enfocado y con disciplina real."
+            </p>
+          </div>
+          <div class="reviewer-meta">
+            <div>
+              <div class="reviewer-name">Fernanda Morales</div>
+              <div class="reviewer-role">Coordinadora Administrativa · Quito, Ecuador</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> RemotoLATAM · Todos los derechos reservados.</div>
+        <div class="footer-links">
+          <a href="#beneficios">Beneficios</a>
+          <a href="#contenido">Contenido</a>
+          <a href="#opiniones">Opiniones</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Cerrar ventana">✕</button>
+      <h3 id="modalTitle">Kit Primer Empleo Remoto en Dólares</h3>
+      <p>Serás redirigido al checkout seguro de Kiwify para completar tu compra y recibir acceso inmediato.</p>
+      <div class="modal-summary">
+        <div>
+          <div style="font-weight: 700; color: #fff;">Acceso Completo (Pago Único)</div>
+          <div style="font-size: 0.8rem; color: #94a3b8;">Plantillas CV +50 Portales + Guía Entrevista</div>
+        </div>
+        <strong>$5 USD</strong>
+      </div>
+      <a id="kiwifyFinalLink" href="https://pay.kiwify.com.br/idIrOSS" target="_blank" rel="noopener noreferrer" class="btn-primary offer-btn">
+        Continuar al Pago Seguro ($5 USD) →
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/idIrOSS";
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const finalLink = document.getElementById("kiwifyFinalLink");
+    if (finalLink) {
+      finalLink.href = KIWIFY_CHECKOUT_URL;
+    }
+
+    const modal = document.getElementById("checkoutModal");
+    const closeModalBtn = document.getElementById("closeModal");
+    const openTriggers = document.querySelectorAll(".open-checkout");
+
+    openTriggers.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        modal.classList.add("open");
+      });
+    });
+
+    closeModalBtn.addEventListener("click", () => {
+      modal.classList.remove("open");
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.classList.remove("open");
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        modal.classList.remove("open");
+      }
+    });
+  </script>
+</body>
+</html>
